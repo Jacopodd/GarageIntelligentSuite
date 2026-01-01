@@ -1,0 +1,124 @@
+############################################
+# Environment / secrets
+############################################
+.env
+.env.*
+!.env.example
+
+############################################
+# Node / JavaScript
+############################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.*.tmp
+.yarn/
+.pnp.*
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+############################################
+# Runtime / app logs
+############################################
+logs/
+*.log
+
+############################################
+# OS junk
+############################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################################
+# IDEs / editors
+############################################
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+*.swp
+*.swo
+
+############################################
+# Java / IntelliJ (se il progetto contiene moduli Java)
+############################################
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+############################################
+# Python (se usi script di supporto)
+############################################
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+pip-wheel-metadata/
+*.egg-info/
+.pytest_cache/
+
+############################################
+# GIS / QGIS / Geo data (non versionare dati pesanti)
+# Se vuoi versionare i "sample" piccoli, rimuovi o eccepisci.
+############################################
+data/
+**/*.gpkg
+**/*.shp
+**/*.dbf
+**/*.shx
+**/*.prj
+**/*.cpg
+**/*.qmd
+**/*.qml
+**/*.qgz
+**/*.qgs
+**/*.tif
+**/*.tiff
+**/*.vrt
+**/*.asc
+**/*.geojson
+**/*.json
+**/*.csv
+
+############################################
+# QGIS cache / temp
+############################################
+.qgis/
+.qgis2/
+*.qgs~
+*.qgz~
+.qgis-cache/
+qgis-cache/
+
+############################################
+# Database dumps / backups
+############################################
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.tar
+
+############################################
+# Local exports / generated artifacts
+############################################
+exports/
+tmp/
+temp/
+*.tmp
+
+############################################
+# Docker (se usi volumi locali)
+############################################
+docker-data/
